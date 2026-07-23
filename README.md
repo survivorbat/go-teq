@@ -1,9 +1,7 @@
-# ✅ Gomock Assert
+# ✅ Gomock Testify Equality
 
 `teq` is a [gomock](https://github.com/uber-go/mock) matcher that uses [testify/assert](https://github.com/stretchr/testify) to perform matches,
 providing testify output for use in gomock.
-
-It's short for _Testify Equality_
 
 > ⚠️ This library was originally called go-mockassert, now it's shorter
 
